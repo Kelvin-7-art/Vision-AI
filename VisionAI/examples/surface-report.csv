@@ -1,0 +1,2 @@
+analysis_id,utc,module,model,filename,kind,frames,processing_seconds,frames_per_second,limitations,summary
+60aa1ecccaa4403c967bf52b7d26504b,2026-11-07T11:44:41.767771+00:00,Industrial inspection,Surface contrast demo,sample-surface.png,image,1,0.0039506920002168044,253.1202128500836,Appearance and lighting affect inspection. Confirm flagged regions against a product-specific standard.,"{""mode"": ""Demo contrast map"", ""flagged_area_percent"": 2.759, ""mean_residual"": 0.00973, ""illustrative_grade"": ""WARNING"", ""residual_threshold"": 0.12}"

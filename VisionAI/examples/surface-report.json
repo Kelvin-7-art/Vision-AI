@@ -1,0 +1,20 @@
+{
+  "analysis_id": "60aa1ecccaa4403c967bf52b7d26504b",
+  "utc": "2026-11-07T11:44:41.767771+00:00",
+  "module": "Industrial inspection",
+  "model": "Surface contrast demo",
+  "filename": "sample-surface.png",
+  "kind": "image",
+  "frames": 1,
+  "processing_seconds": 0.0039506920002168044,
+  "frames_per_second": 253.1202128500836,
+  "predictions": [],
+  "summary": {
+    "mode": "Demo contrast map",
+    "flagged_area_percent": 2.759,
+    "mean_residual": 0.00973,
+    "illustrative_grade": "WARNING",
+    "residual_threshold": 0.12
+  },
+  "limitations": "Appearance and lighting affect inspection. Confirm flagged regions against a product-specific standard."
+}
