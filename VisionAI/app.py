@@ -46,7 +46,7 @@ st.session_state.setdefault("limit", 150)
 PAGES = ["Dashboard", *MODULES, "Model performance", "Settings", "About the project"]
 
 
-@st.cache_resource(show_spinner=False)
+@st.cache_resource(show_spinner=False, max_entries=2)
 def cached(module, model, revision):
     return load(module, model), threading.Lock()
 

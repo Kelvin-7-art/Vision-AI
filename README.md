@@ -1,6 +1,6 @@
 # VisionAI
 
-For Streamlit Community Cloud, follow [DEPLOY.md](DEPLOY.md) and select Python 3.12.
+For Streamlit Community Cloud, follow [DEPLOY.md](DEPLOY.md), select Python 3.12 and use VisionAI/app.py as the main file. Application source is in the VisionAI directory.
 
 A Streamlit research workspace for six computer vision tasks. Each completed run records its model, input name, UTC timestamp, inference time and predictions. The dashboard starts empty and updates from the current session. Model downloads happen on demand.
 
